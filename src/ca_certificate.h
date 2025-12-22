@@ -9,18 +9,6 @@
 
 #define CA_CERTIFICATE_TAG 1
 
-<<<<<<< Updated upstream
-/* GlobalSign Root CA - R1 for https://google.com */
-#if defined(CONFIG_TLS_CREDENTIAL_FILENAMES)
-static const unsigned char ca_certificate[] = "sert.der";
-#else
-static const unsigned char ca_certificate[] = {
-#include "sert.der.inc"
-};
-#endif
-
-#endif
-=======
 
 #if defined(CONFIG_TLS_CREDENTIAL_FILENAMES)
 static const unsigned char ca_certificate[] = "certificate.der";
@@ -31,4 +19,3 @@ static const unsigned char ca_certificate[] = {
 #endif
 
 #endif /* __CA_CERTIFICATE_H__ */
->>>>>>> Stashed changes
